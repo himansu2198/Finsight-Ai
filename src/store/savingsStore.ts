@@ -286,10 +286,12 @@ export const useSavingsStore = create<SavingsState>()(
         return Math.min(Math.round(progress), 100);
       },
 
-      // Calculate months remaining to reach goal
+      // Calculate months remaining to reach goal - FIXED!
       calculateMonthsRemaining: (goal: SavingsGoal) => {
         if (goal.status === 'completed') return 0;
-        if (goal.monthlyContribution === 0) return null;
+        
+        // FIXED: Check if monthlyContribution exists and is greater than 0
+        if (!goal.monthlyContribution || goal.monthlyContribution === 0) return null;
 
         const remaining = goal.targetAmount - goal.currentAmount;
         const months = Math.ceil(remaining / goal.monthlyContribution);
