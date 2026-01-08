@@ -1,73 +1,74 @@
-# React + TypeScript + Vite
+# 🚀 FinSight AI – Smart Personal Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FinSight AI is a **modern AI-powered personal finance web application** that helps users track budgets, savings, investments, and receive intelligent insights using AI.
 
-Currently, two official plugins are available:
+Built with **React + TypeScript + Tailwind CSS**, this project focuses on **real-world SaaS features, clean UI, and product thinking**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### 🧠 AI-Powered Financial Advisor
+- Chat with an AI assistant for financial questions
+- Context-aware responses based on user data
+- Smart fallback logic when AI is unavailable
 
-## Expanding the ESLint configuration
+### 📊 Conversational Charts
+- Ask questions like:
+  - *“Show my spending breakdown”*
+  - *“How is my investment growth?”*
+- AI responds with **text + interactive charts**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 💡 AI-Generated Insights Dashboard
+- Personalized insights such as:
+  - “You overspent on Food by 12%”
+  - “Your savings rate improved this month”
+- Priority-based insight cards with icons & animations
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🔔 Smart Budget Alerts (Toast System)
+- Real-time alerts for:
+  - Budget exceeded
+  - Savings goal milestones
+  - AI insights
+- Fully customizable via notification preferences
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### ❤️ Financial Health Score
+- Overall score (0–100) based on:
+  - Savings rate
+  - Expense ratio
+  - Portfolio diversification
+- Color-coded rating with AI recommendations
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🎯 Savings Goal Simulator
+- Predict time to reach savings goals
+- Monthly projections & completion timeline
+- AI tips to reach goals faster
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### ⚙️ Notification Preferences
+- Toggle alerts for:
+  - Budget alerts
+  - AI insights
+  - Goal completion
+  - Transaction alerts
+- Clean UX with animated switches
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🛠️ Tech Stack
+
+**Frontend**
+- React + TypeScript
+- Vite
+- Tailwind CSS
+- Lucide Icons
+- Zustand (state management)
+
+**AI**
+- Google Gemini API
+
+**Other**
+- Custom hooks
+- Modular folder structure
+- Clean, scalable architecture
+
+---
